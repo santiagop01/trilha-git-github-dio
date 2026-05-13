@@ -1,11 +1,5 @@
 # trilha-git-github-dio
-dio-desafio-github/
-├── README.md
-├── anotacoes/
-│   └── resumo.md
-├── desafios/
-│   └── comandos-git.md
-└── imagens/
+
 
 # Desafio de Projeto DIO - Git e GitHub
 
